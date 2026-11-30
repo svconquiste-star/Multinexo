@@ -51,6 +51,11 @@ export default function Cases() {
             </div>
           ))}
         </div>
+        <p className="mt-8 text-center">
+          <Link href="/cases" className="font-semibold text-purple-600 hover:text-purple-700">
+            Ver todos os cases de tráfego pago, dashboards e IA
+          </Link>
+        </p>
       </div>
     </section>
   )
