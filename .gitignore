@@ -49,3 +49,6 @@ yarn-error.log*
 
 # Cache do TypeScript
 *.tsbuildinfo
+
+# originais das fotos dos demos (nao publicar)
+fotos-originais/

@@ -9,6 +9,7 @@ Daniel Aguiar é estrategista de marketing digital e o profissional por trás da
 ## Serviços
 
 - **Tráfego pago (mídia paga)**: gestão de campanhas no Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads e Kwai Ads, guiada por estratégia e acompanhada em dashboard, com gestão de budgets de médio e alto volume.
+- **Criação de sites**: sites pensados primeiro para o celular, com demonstrações navegáveis em https://multinexo.com.br/cases#sites (marcas fictícias).
 - **SEO e GEO**: otimização para o Google (SEO) e para respostas de IAs como ChatGPT, Gemini e Google AI Overviews (GEO).
 - **Mensuração e tracking**: Google Analytics 4 (GA4), Google Tag Manager, rastreamento de conversões e qualificação de leads (MQL e SQL). Métricas acompanhadas: CAC, ROAS, LTV, CTR e CPL; testes A/B e otimização de conversão.
 - **IA como Vantagem Competitiva**: automação de atendimento, captação e qualificação com Inteligência Artificial — atendente de IA no WhatsApp e fábrica de conteúdo automática.

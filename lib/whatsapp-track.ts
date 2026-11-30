@@ -13,6 +13,7 @@ export function pageType(): string {
   if (p.startsWith('/gestor-de-trafego-pago')) return 'ads_lp'
   if (p.startsWith('/europa')) return 'europa'
   if (p.startsWith('/cases')) return 'case'
+  if (p.startsWith('/demos')) return 'demo'
   if (p.startsWith('/diagnostico')) return 'diagnostico'
   return 'outro'
 }

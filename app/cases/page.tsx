@@ -2,13 +2,14 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
+import SiteDemos from '@/components/case/SiteDemos'
 import LeadFormProvider from '@/components/lead/LeadFormProvider'
 import { CASES, CASE_SLUGS } from '@/lib/cases'
 import { breadcrumb, OG_HOME } from '@/lib/schema'
 
-const TITLE = 'Cases de tráfego pago, dashboards e IA | Daniel Aguiar'
+const TITLE = 'Cases de tráfego pago, sites e IA | Daniel Aguiar'
 const DESCRIPTION =
-  'Cases reais de tráfego pago, dashboards e automação com IA: o que foi feito, os números e os prints de cada projeto.'
+  'Cases reais de tráfego pago, dashboards e IA com números e prints, e demonstrações de criação de sites para você navegar.'
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -30,7 +31,7 @@ export default function CasesIndexPage() {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Cases de tráfego pago, dashboards e IA',
+    name: 'Cases de tráfego pago, sites, dashboards e IA',
     url: 'https://multinexo.com.br/cases',
     inLanguage: 'pt-BR',
     mainEntity: {
@@ -52,10 +53,11 @@ export default function CasesIndexPage() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(trilha) }} />
         <section className="py-20 px-4 sm:px-6 lg:px-8">
           <div className="max-w-5xl mx-auto">
-            <h1 className="section-title text-center">Cases de tráfego pago, dashboards e IA</h1>
+            <h1 className="section-title text-center">Cases de tráfego pago, sites, dashboards e IA</h1>
             <p className="section-subtitle text-center">
               Projetos reais, com o que foi feito, os números e os prints de cada resultado. Os números de cada case
-              são do período indicado, e os resultados variam conforme negócio, oferta e verba.
+              são do período indicado, e os resultados variam conforme negócio, oferta e verba. Veja também as{' '}
+              <a href="#sites" className="underline">demonstrações de criação de sites</a>.
             </p>
 
             <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -79,6 +81,7 @@ export default function CasesIndexPage() {
             </div>
           </div>
         </section>
+        <SiteDemos />
         <Footer />
       </main>
     </LeadFormProvider>

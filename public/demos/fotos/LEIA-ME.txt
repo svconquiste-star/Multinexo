@@ -1,0 +1,20 @@
+FOTOS DOS SITES DEMONSTRATIVOS (os dois demos usam as mesmas)
+
+Salve nesta pasta com EXATAMENTE estes nomes (.jpg, .png ou .webp):
+
+  hero-rio         capa da casa do Rio (foto deitada, bonita no corte vertical)
+  hero-atenas      capa da casa de Atenas
+  rio-1 ... rio-6        galeria da casa do Rio (sala, quarto, piscina, vista...)
+  atenas-1 ... atenas-6  galeria da casa de Atenas
+  concierge        foto da página de concierge
+  corporativo      foto da página de estadias corporativas
+  sobre            foto da página "Sobre"
+
+Opcional (vídeo curto, até ~8 MB):
+  video-rio.mp4
+  video-atenas.mp4
+
+Tamanho recomendado: 1920 px no lado maior e até 350 KB por foto
+(site rápido no celular). Use só fotos que você tem direito de publicar.
+
+Depois de salvar, é só atualizar a página no navegador.
