@@ -4,6 +4,7 @@ import AdsSteps from '@/components/ads/AdsSteps'
 import TrustBar from '@/components/TrustBar'
 import Sobre from '@/components/Sobre'
 import Services from '@/components/Services'
+import CriacaoSites from '@/components/CriacaoSites'
 import Cases from '@/components/Cases'
 import TrafficResults from '@/components/TrafficResults'
 import DashboardShowcase from '@/components/DashboardShowcase'
@@ -58,6 +59,7 @@ export default function Home() {
         title="Como eu ajudo o seu negócio a crescer"
         subtitle="Atrair, atender e medir em um só lugar: tráfego pago, atendimento com IA, dashboard e consultoria."
       />
+      <CriacaoSites />
       <ServiceCatalog />
       <AdsFit />
       <AdsSteps

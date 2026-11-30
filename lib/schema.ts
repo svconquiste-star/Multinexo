@@ -43,6 +43,15 @@ export const OFFER_CATALOG = {
         '@type': 'Offer',
         itemOffered: {
           '@type': 'Service',
+          name: 'Criação de sites',
+          description:
+            'Criação de sites pensados primeiro para o celular, com páginas de produto ou serviço, formulário e WhatsApp.',
+        },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'Service',
           name: 'SEO e GEO',
           description:
             'Otimização para o Google (SEO) e para respostas de IAs como ChatGPT, Gemini e Google AI Overviews (GEO).',
