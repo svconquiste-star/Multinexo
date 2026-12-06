@@ -18,6 +18,7 @@ const mensuracao = [
   'Google Tag Manager (GTM) e ferramentas de tracking',
   'Pixel e conversões configurados em cada plataforma',
   'Qualificação de leads: MQL (lead de marketing) e SQL (lead pronto para venda)',
+  'CRM e conversões offline: a venda fechada volta para a Meta e o Google',
 ]
 
 const seo = [
@@ -94,6 +95,11 @@ export default function ServiceCatalog({
                 </li>
               ))}
             </ul>
+            {showSeo && (
+              <p className="mt-4 text-sm">
+                <Link href="/crm-e-conversoes-offline" className="text-purple-700 underline-offset-2 hover:underline">Ver CRM e conversões offline</Link>
+              </p>
+            )}
           </div>
 
           {showSeo && (

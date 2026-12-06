@@ -32,6 +32,7 @@ const blocos = [
       { nome: 'LinkedIn', href: '/gestor-de-linkedin-ads' },
       { nome: 'Google', href: '/gestor-de-google-ads' },
       { nome: 'Medição com GA4', href: '/ga4-e-google-tag-manager' },
+      { nome: 'CRM e vendas offline', href: '/crm-e-conversoes-offline' },
     ],
   },
 ]

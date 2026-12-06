@@ -561,7 +561,87 @@ const GA4_GTM: Servico = {
   whatsMsg: 'Olá! Quero uma análise gratuita da mensuração (GA4 e Google Tag Manager) do meu site.',
 }
 
+const CRM_OFFLINE: Servico = {
+  slug: 'crm-e-conversoes-offline',
+  plataforma: 'CRM e Conversões Offline',
+  title: 'CRM e conversões offline: do anúncio à venda fechada',
+  description:
+    'Ligo o seu CRM aos anúncios da Meta e do Google e envio de volta as vendas fechadas (conversões offline), para as campanhas trazerem cliente, não só contato.',
+  h1: 'CRM e conversões offline: mostre às plataformas quem realmente comprou',
+  heroFrase:
+    'Ligo o seu CRM às campanhas da Meta e do Google e devolvo para elas as vendas fechadas fora do site, para os anúncios aprenderem com quem compra e não só com quem preenche um formulário.',
+  breadcrumb: 'CRM e conversões offline',
+  oQueE: {
+    pergunta: 'O que são conversões offline?',
+    resposta:
+      'Conversão offline é uma venda ou etapa comercial que acontece fora do site, como o fechamento no WhatsApp, por telefone ou na loja. Quando o CRM registra essa venda e ela é enviada de volta para a Meta ou para o Google Ads, a plataforma passa a saber quais anúncios trouxeram clientes de verdade, e não apenas contatos.',
+  },
+  entregasTitulo: 'O que eu faço no seu CRM e nas campanhas',
+  entregas: [
+    { titulo: 'Funil e etapas no CRM', texto: 'As etapas do atendimento (novo contato, qualificado, proposta, venda) definidas e registradas do mesmo jeito pela equipe.' },
+    { titulo: 'Origem de cada lead', texto: 'Cada contato guarda de qual anúncio e campanha veio, com UTMs e identificadores salvos no CRM.' },
+    { titulo: 'Envio das vendas para a Meta', texto: 'Eventos de venda e de qualificação enviados à Meta (API de Conversões), para a campanha otimizar para quem compra.' },
+    { titulo: 'Importação no Google Ads', texto: 'Vendas e leads qualificados enviados ao Google Ads como conversões importadas, ligadas ao clique que originou o contato.' },
+    { titulo: 'Privacidade e consentimento', texto: 'Só os dados necessários, com a base legal definida (LGPD) e sem enviar o que o cliente não autorizou.' },
+    { titulo: 'Dashboard de ponta a ponta', texto: 'Investimento, leads, vendas e custo por venda no mesmo painel, por campanha.' },
+  ],
+  campanhasTitulo: 'O que passa a ser medido',
+  campanhas: [
+    { nome: 'Lead qualificado', texto: 'Quantos contatos viraram oportunidade, por campanha e criativo.' },
+    { nome: 'Venda fechada', texto: 'Quais anúncios trouxeram pedidos e contratos, mesmo quando a venda foi no WhatsApp ou na loja.' },
+    { nome: 'Custo por venda (CAC)', texto: 'O quanto custou, em anúncio, cada cliente conquistado.' },
+    { nome: 'Tempo até a venda', texto: 'Quantos dias passam entre o clique e o fechamento, importante para B2B e vendas longas.' },
+  ],
+  mensuracaoTitulo: 'Ferramentas que eu uso',
+  mensuracao: [
+    'CRM do cliente (ou planilha organizada, quando ainda não há CRM)',
+    'API de Conversões da Meta e Pixel',
+    'Importação de conversões offline no Google Ads e Google Analytics 4',
+    'Google Tag Manager e dashboard de resultados',
+  ],
+  mensuracaoNota:
+    'O que dá para enviar depende do seu CRM e do que o cliente autorizou. Na análise eu verifico o que já é possível e o que precisa ser ajustado antes.',
+  exteriorTitulo: 'Para vendas B2B e B2C, no Brasil e no exterior',
+  exteriorTexto:
+    'Serve para quem vende para empresas (ciclo longo, várias pessoas na decisão) e para quem vende para o consumidor por WhatsApp, telefone ou loja. Atendo 100% online.',
+  honorarioGestao: false,
+  caseNoHero: false,
+  passos: [
+    { title: 'Análise gratuita', text: 'Você chama no WhatsApp ou preenche o formulário. Eu olho como as vendas são registradas hoje e retorno em até 1 dia útil.' },
+    { title: 'Plano de dados', text: 'Defino as etapas do funil, quais eventos enviar às plataformas e como ligar cada venda ao anúncio de origem.' },
+    { title: 'Integração e testes', text: 'Configuro o envio dos eventos e confiro, caso a caso, se a venda chegou na plataforma certa.' },
+    { title: 'Dashboard e otimização', text: 'Você recebe o painel com custo por venda por campanha e as campanhas passam a ser ajustadas por esse número.' },
+  ],
+  comparacao: {
+    pergunta: 'Qual a diferença entre conversão offline e a configuração de GA4 e Google Tag Manager?',
+    resposta:
+      'O GA4 e o Tag Manager medem o que acontece no site, como cliques no WhatsApp e envios de formulário. A conversão offline vai além: registra o que aconteceu depois, no atendimento, como a venda fechada, e devolve esse dado para a plataforma de anúncio. Um complementa o outro.',
+    outroSlug: 'ga4-e-google-tag-manager',
+    outroNome: 'GA4 e Google Tag Manager',
+  },
+  faq: [
+    {
+      q: 'Preciso ter um CRM para usar conversões offline?',
+      a: 'Ajuda muito, mas não é obrigatório para começar. Se a equipe ainda registra as vendas em planilha, dá para organizar o registro e enviar os dados em lote. Na análise eu vejo o que faz sentido para o seu momento.',
+    },
+    {
+      q: 'Posso enviar os dados dos meus clientes para a Meta e para o Google?',
+      a: 'Só o que for necessário e com base legal definida pela LGPD, como o consentimento do cliente. A configuração considera isso e eu não envio o que não foi autorizado.',
+    },
+    {
+      q: 'Isso garante mais vendas?',
+      a: 'Não. Ele melhora a informação que as plataformas usam para otimizar, mas o resultado depende da oferta, do atendimento e da verba. Sem dados de venda, a campanha tende a otimizar só para contatos.',
+    },
+    {
+      q: 'Funciona para venda por WhatsApp?',
+      a: 'Sim, desde que a venda seja registrada em algum lugar (CRM ou planilha) com a origem do contato. É o caso mais comum nos pequenos negócios.',
+    },
+  ],
+  serviceType: 'Integração de CRM com anúncios e envio de conversões offline para Meta Ads e Google Ads',
+  whatsMsg: 'Olá! Quero uma análise gratuita para ligar o meu CRM aos anúncios e enviar as vendas como conversões offline.',
+}
+
 export const SERVICOS: Record<string, Servico> = Object.fromEntries(
-  [META, GOOGLE, TIKTOK, LINKEDIN, KWAI, SEO_GEO, GA4_GTM].map((s) => [s.slug, s])
+  [META, GOOGLE, TIKTOK, LINKEDIN, KWAI, SEO_GEO, GA4_GTM, CRM_OFFLINE].map((s) => [s.slug, s])
 )
 export const SERVICO_SLUGS = Object.keys(SERVICOS)
